@@ -1,0 +1,17 @@
+# Pacientes
+PACIENTE;Juan Perez;124;18;avenida
+PACIENTE;Maria Lopez;456;21;calle
+PACIENTE;Carlos Ramirez;789;11;Carerea
+
+# Órdenes
+ORDEN;124;Medicina General;FACTURADOR
+ORDEN;124;Ortopedia;FACTURADOR
+ORDEN;456;Medicina General;FACTURADOR
+ORDEN;789;Medicina General;FACTURADOR
+
+# Historias Clínicas
+HISTORIA;124;1;Paciente con síntomas de gripe;MEDICO
+HISTORIA;124;2;Control de presión arterial;MEDICO
+HISTORIA;456;3;Consulta por dolor de cabeza;MEDICO
+HISTORIA;789;4;Control anual de crecimiento;MEDICO
+
